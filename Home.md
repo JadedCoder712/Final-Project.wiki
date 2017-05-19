@@ -1,103 +1,33 @@
-_Welcome to the Mt.Everest Hiking Simulator wiki!_
+_Welcome to the Fighter Plane Simulator wiki!_
 
 ***
 
 
-**People:**
-- Trek Leader (you!)
-- Hiker #1(perhaps a friend)
-- Sherpa #1
-- Sherpa #2
-- Sherpa #3
+_Keyboard Commands_
 
-**Items:**
-_See below for more detail into the item system_
-- Rations
-- Sets of Clothes
-- Ice Picks
-- Tents
-- Fuel
-- Water
+ _d_ = Forward (on the Runway). This will move the plane forward in order to take off. However, it does not do anything in air.
 
-**Time:**
-Time is decided based on which point you choose to start from. 
-Time is affected by:
-  - Resting and eating during hiking
-  - How you choose to cross ravines and ice faces.
-  - The paths you choose affect how much time you spend. (e.g. risk climbing rock wall to save time, or take a path up the side that will take longer)
-  - Tea time
-  - The pace you decide to go at (this can be changed mid-game)
-  - How long you choose to stay at camps
-  - The pace you go at 
-  - Randomized factors (e.g. Snowstorms, gear breaking, losing the trail, helping fallen hikers {and how long it takes to revive them})
-  - Preset Factors: _Distance between camps, when you sleep_
+_a_ = Runway Brakes (on the runway). This will stop the plane only when on the runway.
 
+_Left arrow key_ = Up. This moves the plane's nose up, which will then move the plane up. However, this does not work on the runway, only when you have built up enough speed and taken off. 
 
-**Variables:**
-_What is held throughout the game. Sticks with you._
+_Right arrow key_ = Down. Similar to left arrow key, but moves plane nose down. 
 
-  - Health
-  - Cold
-  - Items (see above)
-  - Time
-  - People
-  - Risk Factors
+_Up arrow key_ = Precision Up. A more delicate version of the left arrow key, used for precisely moving the plane's nose up.
 
+_Down arrow key_ = Precision Down. A more delicate version of the right arrow key, used for precisely moving the plane's nose down.
 
-**Factors:**
- _What changes the way you play your game._
+_z_ = Boost. Increases the plane's speed while the key is active.
 
-  - Weather
-  - Health
-  - Temperature
-  - Risk
-  - Amount of Items
-  - Cold
-  - Hikers Down
-  - Number of People
-  - Time (?)
-  - Money (see Items)
-  - Rate of Rations (you may change this, and this will affect your health)
-  - Pace
+_t_ = Autopilot/Self righting. Moves the plane's nose back to a horizontal position. Keeps it at that position for a short period of time after pressing the button, meaning you will not be able to move the nose for a short time.
 
+_p_ = Respawn. Resets all targets and respawns the plane back at the bottom left-hand corner. 
 
-**Possible Mini Games:**
+_b_ = Bomb Drop. Drops a small bomb at the same rate of the plane from the plane's position, but has a downward velocity. Pressing the button as a bomb is already falling will detonate that bomb.
 
-  - First Aid
+_n_ = Nuke Drop. Drops a nuke at the same rate of the plane from the plane's position, but has a downward velocity. Pressing the button as a nuke is already falling will detonate that nuke.
 
+_r_ = Reload. Resets the nukes and the bombs, meaning you will have all your bombs and nukes back.
 
-**Health:**
-_Health is affected by how you play the game._ 
-
-Health can be affected by:
-  - Amount of Rations (no rations)
-  - Rate of Rations
-  - Pace
-  - Taking rests/stops
-  - Crossing Ravines and Ice Walls
-  - Cold
-  - Weather
-
-**Money:**
-
-
-**Items:**
-
-Items can be bought at the beginning of the game. 
-At certain camps (such as Base Camp) there are options to buy items again. 
-Items can be scavenged off of dead hikers.
-Items are sometimes randomly lost/broken during regular hiking.
-Your decision of how to cross ravines or climb ice walls will decide whether you lose items at that time, and how many. 
-Items can be traded with other hikers.
-If someone in your party dies, you must decide how to split up the items they are carrying, or leave them. You do have a certain amount of weight you can carry!
-
-
-**Weather:**
-
-
-**Risk:**
-
-
-**Winning/Losing the Game:**
-
+_u_ = Reset targets. Resets all targets once they are destroyed.
 

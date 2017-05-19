@@ -31,3 +31,5 @@ _r_ = Reload. Resets the nukes and the bombs, meaning you will have all your bom
 
 _u_ = Reset targets. Resets all targets once they are destroyed.
 
+_f_ = Landing. Will create a huge downward velocity on the plane, which will allow you to land safely if you slowly touch the ground. Similar to the flaps on a plane.
+

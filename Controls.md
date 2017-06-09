@@ -23,13 +23,19 @@ _t_ = Autopilot/Self righting. Moves the plane's nose back to a horizontal posit
 
 _p_ = Respawn. Resets all targets and respawns the plane back at the bottom left-hand corner. 
 
-_b_ = Bomb Drop. Drops a small bomb at the same rate of the plane from the plane's position, but has a downward velocity. Pressing the button as a bomb is already falling will detonate that bomb.
+_b_ = Bomb Drop. Drops a small bomb at the same rate of the plane from the plane's position, but has a downward velocity. Pressing the button as a bomb is already falling will detonate that bomb. **Be Warned**: _Due to the nature of the detonator, attempting to drop a bomb if you are outside of a horizontal angle will blow up your plane._
 
-_n_ = Nuke Drop. Drops a nuke at the same rate of the plane from the plane's position, but has a downward velocity. Pressing the button as a nuke is already falling will detonate that nuke.
+_n_ = Nuke Drop. Drops a nuke at the same rate of the plane from the plane's position, but has a downward velocity. Pressing the button as a nuke is already falling will detonate that nuke. **Be Warned**: _Due to the nature of the detonator, attempting to drop a nuke if you are outside of a horizontal angle will blow up your plane._
 
 _r_ = Reload. Resets the nukes and the bombs, meaning you will have all your bombs and nukes back.
 
 _u_ = Reset targets. Resets all targets once they are destroyed.
 
 _f_ = Landing. Will create a huge downward velocity on the plane, which will allow you to land safely if you slowly touch the ground. Similar to the flaps on a plane.
+
+_x_ = Slow Down. Slows your plane down in order to more easily intercept enemies.
+
+_k_ = Kamikaze. Last resort. Blows up your plane, destroying all nearby sprites within the blast radius.
+
+
 
